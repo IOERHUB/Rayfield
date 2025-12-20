@@ -27,10 +27,13 @@ local Window = Rayfield:CreateWindow({
 })
 
 local MainTab = Window:CreateTab("🏠 Home", nil)
+local Troll = Window:CreateTab("😵‍💫 Troll Script", nil)
 local Jail = Window:CreateTab("🔒 Jailbreak", nil)
 local MVSD = Window:CreateTab("🔫 MVSD", nil)
 local Stro = Window:CreateTab("💪 The Strongest", nil)
 local Fish = Window:CreateTab("🐟 Fish It", nil)
+local Evade = Window:CreateTab("🏃 Evade", nil)
+local Night = Window:CreateTab("🌲99 Night", nil)
 local MainSection = MainTab:CreateSection("Main")
 local MainSection = MVSD:CreateSection("No Keyless")
 
@@ -60,7 +63,7 @@ if _G.infinJumpStarted == nil then
 	_G.infinJumpStarted = true
 	
 	--Notifies readiness
-	game.StarterGui:SetCore("SendNotification", {Title="Youtube Hub"; Text="Infinite Jump Activated!"; Duration=5;})
+	game.StarterGui:SetCore("SendNotification", {Title="IOER HUB"; Text="Infinite Jump Activated!"; Duration=5;})
 
 	--The actual infinite jump
 	local plr = game:GetService('Players').LocalPlayer
@@ -135,6 +138,7 @@ local Button = MainTab:CreateButton({
    end,
 })
 
+local OtherSection = Jail:CreateSection("Keyless And Op")
 local Button = Jail:CreateButton({
    Name = "Rendex Hub",
    Callback = function()
@@ -255,6 +259,87 @@ local Button = Fish:CreateButton({
    Name = "Blessed Hub",
    Callback = function()
    loadstring(game:HttpGet("https://pastebin.com/raw/iyYc5zds"))()
+   end,
+})
+
+local MainSection = Evade:CreateSection("Main")
+local Button = Evade:CreateButton({
+   Name = "Iliankytb Hub",
+   Callback = function()
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/Iliankytb/Iliankytb/main/NewbestEvadeCheat"))()
+   end,
+})
+
+local Button = Evade:CreateButton({
+   Name = "kasra50 Hub",
+   Callback = function()
+   loadstring(game:HttpGet('https://raw.githubusercontent.com/kasra50/Idk/refs/heads/main/I%20mean%20nobody%20can%20stop%20me.txt'))()
+   end,
+})
+
+local Button = Evade:CreateButton({
+   Name = "LabyCatUser Hub",
+   Callback = function()
+   loadstring(game:HttpGet('https://raw.githubusercontent.com/LabyCatUser/rawr/refs/heads/main/evade.lua'))()
+   end,
+})
+
+local MainSection = Evade:CreateSection("Keyless And OP")
+local Button = Evade:CreateButton({
+   Name = "Best Evade #1",
+   Callback = function()
+   loadstring(game:HttpGet("https://rawscripts.net/raw/Evade-Evade-The-Best-Free-GUI-Script-lots-of-Features-20718"))()
+   end,
+})
+
+local MainSection = Night:CreateSection("Keyless And OP")
+local Button = Night:CreateButton({
+   Name = "Overpower",
+   Callback = function()
+   loadstring(game:HttpGet("https://pastebin.com/raw/CgiJB7mR"))()
+   end,
+})
+
+local Button = Night:CreateButton({
+   Name = "Soluna",
+   Callback = function()
+   loadstring(game:HttpGet("https://soluna-script.vercel.app/99-Nights-in-the-Forest.lua",true))()
+   end,
+})
+
+local Button = Night:CreateButton({
+   Name = "RiftHub",
+   Callback = function()
+   loadstring(game:HttpGet("https://rifton.top/loader.lua"))()
+   end,
+})
+
+local MainSection = Troll:CreateSection("Main")
+local Button = Troll:CreateButton({
+   Name = "Super Ring V6",
+   Callback = function()
+   loadstring(game:HttpGet("https://pastebin.com/raw/hhyT3gQr"))()
+   end,
+})
+
+local Button = Troll:CreateButton({
+   Name = "Anti-TP",
+   Callback = function()
+   loadstring(game:HttpGet("https://pastebin.com/raw/VttTZyrT"))()
+   end,
+})
+
+local Button = Troll:CreateButton({
+   Name = "Anti-Fling",
+   Callback = function()
+   loadstring(game:HttpGet("https://pastebin.com/raw/MhJDcWjR"))()
+   end,
+})
+
+local Button = Troll:CreateButton({
+   Name = "No Cooldown Click",
+   Callback = function()
+   loadstring(game:HttpGet("https://pastebin.com/raw/5qXz6a5L"))()
    end,
 })
 
